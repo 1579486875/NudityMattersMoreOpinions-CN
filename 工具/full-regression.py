@@ -51,6 +51,14 @@ GATES = {
         ('占位符对账', '工具/check-placeholders.py', [], True),
         ('数字权威统计', '工具/count-numbers.py', [], False),
         ('部署目录同步（dry-run）', '工具/sync-deploy.py', [], True),
+        # ⚠ 2026-12-04 加（R16 发现的盲区）：上面那条 sync-deploy.py **只管**
+        #   About/Assemblies/LoadFolders.xml/三份发布文档，**完全不管 Languages/**；
+        #   语言目录归 sync-deploy-all.py（它按三棵树比对，其中第三棵就是 v1.7\Languages\）。
+        #   但 full-regression 之前**从没调过它** —— 于是「v1.7\ 下的文件是否同步到部署目录」
+        #   这件事只由 check-deploy-parity.py 事后发现，而 sync-deploy.py 会报「0 差异」，
+        #   两边结论打架。实测这次就是：20 个已删残留 + 2 个旧版文件躺在 1.6 副本里，
+        #   sync-deploy 说没事，parity 才抓出来。
+        ('部署语言树同步（dry-run）', '工具/sync-deploy-all.py', [], True),
         # 2026-11-16 加（审查 D-01）：上面那条只查 1.7 的 6 个文件。
         # 本条查**每个**部署目标的**全部**发布文件，双向比对 —— 1.6 引擎副本
         # 长期落在 v1.4.23（缺 105 / 旧 9 / 多余 49）就是这条抓出来的。
