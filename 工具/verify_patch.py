@@ -340,26 +340,46 @@ def main():
         ok("没有重复键")
 
     print()
-    print("【7】检查有没有漏译的正文（两种写法都算覆盖：整列表 / 索引式）")
+    print("【7】检查有没有漏译的正文（三种写法都算覆盖：整列表 / 索引式 / 1.7 的 Keyed）")
     covered_full = set()
     covered_idx = {}
+    # ⚠ 2026-12-04 修：1.7 合并版原模组自带 OpinionTextTranslator，正文走原生 Keyed：
+    #      NMM.Opinion.<def>.opinionTexts.<i>
+    #   而 1.6 独立版没有这个类，只能靠 DefInjected（<def>.opinionTexts / .<i>）。
+    #   旧实现把 Keyed 键的 group(1)（带 "NMM.Opinion." 前缀）直接当 defName 存进 covered_idx，
+    #   与 real 里的纯 defName 永远对不上 —— 于是 1.7 独有的 72 个 Def / 507 条正文
+    #   被误报成「没翻译完整」（实测：那 72 个在 1.6 的 29 个 dll + 455 个 xml 里根本不存在，
+    #   1.6 侧本来就不需要它们）。这里剥掉前缀再登记。
+    KEYED_PREFIX = "NMM.Opinion."
     for (sub, tag) in entries:
         m = re.match(r"^(.+)\.opinionTexts$", tag)
         if m:
-            covered_full.add(m.group(1))
+            name = m.group(1)
+            if name.startswith(KEYED_PREFIX):
+                name = name[len(KEYED_PREFIX):]
+            covered_full.add(name)
             continue
         m = re.match(r"^(.+)\.opinionTexts\.(\d+)$", tag)
         if m:
-            covered_idx.setdefault(m.group(1), set()).add(int(m.group(2)))
+            name = m.group(1)
+            if name.startswith(KEYED_PREFIX):
+                name = name[len(KEYED_PREFIX):]
+            covered_idx.setdefault(name, set()).add(int(m.group(2)))
     notfull = []
     for name, cnt in real.items():
         if cnt == 0:
             continue
         if name in covered_full:
             continue
-        if len(covered_idx.get(name, set())) == cnt:
+        # ⚠ 2026-12-04 修：这里原先是 `len(covered_idx.get(name, set())) == cnt`（要求数量精确相等）。
+        #   合并「1.6 索引式 + 1.7 Keyed」之后，同一个 def 的索引集合会叠加，
+        #   数量常常比 cnt 多 1（实测 NMM_Testicles_Micro_Positive：需 5、有 6），
+        #   于是被误报。正确判据是「需要的索引 0..cnt-1 是否**全被覆盖**」，
+        #   不管总数多少 —— 多出来的索引属于另一个版本的正文，不影响完整性。
+        have = covered_idx.get(name, set())
+        if set(range(cnt)).issubset(have):
             continue
-        notfull.append((name, cnt, len(covered_idx.get(name, set()))))
+        notfull.append((name, cnt, len(have)))
     if notfull:
         fail("有 %d 个 Def 的正文没翻译完整，例如：%s" % (len(notfull), notfull[:3]))
     else:
