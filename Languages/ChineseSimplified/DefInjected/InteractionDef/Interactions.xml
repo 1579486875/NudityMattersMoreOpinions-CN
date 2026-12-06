@@ -87,12 +87,12 @@
   <Naked_Observed_Interaction.logRulesInitiator.rulesStrings>
     <li>r_logentry-&gt;[RECIPIENT_nameDef] [saw] 我完全暴露，我的全部 [nudity] 都展露无遗。</li>
     <li>r_logentry-&gt;这是一个[emotion]时刻，当[RECIPIENT_nameDef] [saw]我的[nudity]时。</li>
-    <li>r_logentry-&gt;我当时就在那里，展示着我的 [nudity]，而我 [saw] [RECIPIENT_nameDef] 忍不住 [stare]。</li>
+    <li>r_logentry-&gt;我当时就在那里，展示着我的 [nudity]，而我 [saw] [RECIPIENT_nameDef] 忍不住 [staring]。</li>
     <li>r_logentry-&gt;当 [RECIPIENT_nameDef] [saw] 我的 [nudity] 时，我的第一个念头是一种 [emotion] 的情感。</li>
     <li>r_logentry-&gt;我感觉到[RECIPIENT_nameDef]的[staring]目光与我的目光相遇，他们看到了我的[nudity]。</li>
     <li>r_logentry-&gt;我完全[nudity]的样子似乎让[RECIPIENT_nameDef]感到...[emotion]情绪。我[saw]他们在看。</li>
     <li>r_logentry-&gt;[RECIPIENT_nameDef][saw]我。我当时完全赤裸，我感到[RECIPIENT_possessive]的[emotion]目光落在我身上。</li>
-    <li>r_logentry-&gt;[RECIPIENT_nameDef]的目光落在我身上，我[realized that]他们正在[staring]我的[nudity]。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef]的目光落在我身上，我意识到他们正在[staring]我的[nudity]。</li>
     <li>r_logentry-&gt;我一丝不挂。我[saw][RECIPIENT_nameDef]以一种[emotion]的着迷看着我[nudity]。</li>
     <li>r_logentry-&gt;当[RECIPIENT_nameDef][saw]我的[nudity]时，[RECIPIENT_possessive]的反应完全是[emotion]的表情；他们无法停止[staring]。</li>
     <li>saw-&gt;已经看到</li>
@@ -426,11 +426,11 @@
     <li>r_logentry-&gt;我僵住了。[RECIPIENT_nameDef]只是[staring]着，因为在我[masturbation]时[saw]见了我。</li>
     <li>r_logentry-&gt;我[saw]见了[RECIPIENT_nameDef]。[RECIPIENT_possessive]脸上[emotion]的表情确认了他们完全知道自己撞见了什么。</li>
     <li>r_logentry-&gt;我从未感到如此[emotion]。[RECIPIENT_nameDef]在我[masturbation]时当场抓了个正着。</li>
-    <li>r_logentry-&gt;真倒霉。[RECIPIENT_nameDef]当然会在我忙着[masturbation]时走进来。[RECIPIENT_possessive]的[stare]目光刺人。</li>
+    <li>r_logentry-&gt;真倒霉。[RECIPIENT_nameDef]当然会在我忙着[masturbation]时走进来。[RECIPIENT_possessive]的[staring]目光刺人。</li>
     <li>r_logentry-&gt;我试图停下，但太晚了。我[saw]到熟悉的脸上浮现出[emotion]的恍然大悟，那是[RECIPIENT_nameDef]。</li>
     <li>r_logentry-&gt;我私密的[masturbation]时刻被[RECIPIENT_nameDef]的[emotion]目光打断了。</li>
     <li>r_logentry-&gt;我们只是[emotion]地对视了一会儿。我，正在[masturbation]中，和[RECIPIENT_nameDef]，他刚才[saw]见了我。</li>
-    <li>r_logentry-&gt;我希望地面能把我整个吞下去。[RECIPIENT_nameDef] [saw] 了我。[RECIPIENT_possessive] [stare] 只是... [emotion] 情绪.</li>
+    <li>r_logentry-&gt;我希望地面能把我整个吞下去。[RECIPIENT_nameDef] [saw] 了我。[RECIPIENT_possessive] [staring] 只是... [emotion] 情绪.</li>
     <li>saw-&gt;已经看到</li>
     <li>saw-&gt;注意到</li>
     <li>saw-&gt;捕捉到</li>
@@ -850,7 +850,7 @@
   <Sauna_Observed_Interaction.label>观察桑拿</Sauna_Observed_Interaction.label>
   <Sauna_Observed_Interaction.logRulesInitiator.rulesStrings>
     <li>r_logentry-&gt;[using_sauna]时，我[saw][RECIPIENT_nameDef]正在[staring]我的[nudity]。带着[emotion]的表情，我回看了一眼[RECIPIENT_possessive][emotion]的眼神。</li>
-    <li>r_logentry-&gt;[using_sauna]时的酷热，与我[felt]在[staring][RECIPIENT_nameDef]目光下的[emotion]情感相比，根本不算什么。</li>
+    <li>r_logentry-&gt;[using_sauna]时的酷热，与我在[staring][RECIPIENT_nameDef]目光下感受到的[emotion]情感相比，根本不算什么。</li>
     <li>r_logentry-&gt;即使在桑拿昏暗的灯光下，我也无法忽略[RECIPIENT_nameDef][staring]我汗湿的[nudity]。</li>
     <li>r_logentry-&gt;我试图在[using_sauna]时冷静下来，但我[saw][RECIPIENT_nameDef]在那里，带着[emotion]的好奇心[staring]我。</li>
     <li>r_logentry-&gt;与[RECIPIENT_nameDef]一起蒸桑拿变得尴尬，当我[saw]他们[staring]。[RECIPIENT_possessive]的目光是纯粹[emotion]情绪。</li>
@@ -1037,7 +1037,7 @@
     <li>r_logentry-&gt;我正 [HotTub]，当我 [saw] [RECIPIENT_nameDef] [staring] 我的 [nudity]。带着 [emotion] 的表情，我回看了一眼 [RECIPIENT_possessive] [emotion] 目光。</li>
     <li>r_logentry-&gt;当 [HotTub] 时，气泡没能遮住我的 [nudity]；我 [saw] [RECIPIENT_nameDef] [staring] 着我，带着 [emotion] 的强度。</li>
     <li>r_logentry-&gt;我正[HotTub]，但我 [saw] [RECIPIENT_nameDef] 以 [emotion] 的方式 [staring] 着我。</li>
-    <li>r_logentry-&gt;我 [saw] [RECIPIENT_nameDef] [staringt] 着越过热水浴缸边缘。来自 [RECIPIENT_nameDef] 的目光是纯粹的 [emotion] 情感。</li>
+    <li>r_logentry-&gt;我 [saw] [RECIPIENT_nameDef] [staring] 着越过热水浴缸边缘。来自 [RECIPIENT_nameDef] 的目光是纯粹的 [emotion] 情感。</li>
     <li>r_logentry-&gt;我 [saw] [RECIPIENT_nameDef] 在 [staring] 我 [HotTub] 时，带着 [emotion] 的表情。</li>
     <li>r_logentry-&gt;当 [HotTub] 时，一切都被遗忘，当我 [saw] [RECIPIENT_nameDef] 脸上 [emotion] 的表情。</li>
     <li>r_logentry-&gt;我 [saw] [RECIPIENT_nameDef] 正在 [staring] 我 [HotTub]；水没有提供太多掩护。</li>
@@ -2560,7 +2560,7 @@
     <li>r_logentry-&gt;我 [saw] [RECIPIENT_nameDef] 带着 [emotion] 的好奇注视着我在 [MedicalBottomSelf]。</li>
     <li>r_logentry-&gt;我 [saw] [RECIPIENT_nameDef] [staring] 我的 [genitals]，感到一阵 [emotion] 涌上心头。</li>
     <li>r_logentry-&gt;我正在 [MedicalBottomSelf] 时，被我从 [RECIPIENT_nameDef] 那里 [saw] 到的强烈 [emotion] 凝视打断了。</li>
-    <li>r_logentry-&gt;我暴露的 [genitals] 是出于实际原因，但我 [saw] [RECIPIENT_nameDef] 的 [emomtion] 表情绝非医疗所需。</li>
+    <li>r_logentry-&gt;我暴露的 [genitals] 是出于实际原因，但我 [saw] [RECIPIENT_nameDef] 的 [emotion] 表情绝非医疗所需。</li>
     <li>r_logentry-&gt;我试图忽略[RECIPIENT_possessive]的存在，但我[saw][RECIPIENT_nameDef]用[emotion]的目光盯着我的[genitals].</li>
     <li>r_logentry-&gt;我原本是[MedicalBottomSelf]，直到我 [saw] [RECIPIENT_nameDef] 监视我的一举一动。</li>
     <li>r_logentry-&gt;我以[emotion]的目光与[RECIPIENT_nameDef]相遇，知道他们[saw]我暴露的[genitals]。</li>
@@ -2672,7 +2672,7 @@
     <li>r_logentry-&gt;我被镇静但仍足够清醒，能[saw] [RECIPIENT_nameDef] [staring]带着一种令人不安的[emotion]。</li>
     <li>r_logentry-&gt;我的完全[nudity]被展示，我在[Surgery]，我[saw][RECIPIENT_nameDef]在观看。</li>
     <li>r_logentry-&gt;当我[saw][RECIPIENT_nameDef]在[staring]时，当我正在[Surgery]时，我感到一种奇怪的[emotion]情感。</li>
-    <li>r_logentry-&gt;我[saw] [RECIPIENT_nameDef]带着[emotion]的表情欣赏我的[nudity]，而我正在[surgery]。</li>
+    <li>r_logentry-&gt;我[saw] [RECIPIENT_nameDef]带着[emotion]的表情欣赏我的[nudity]，而我正做着手术。</li>
     <li>r_logentry-&gt;在麻醉药完全生效之前，我[saw]到[RECIPIENT_nameDef]的眼睛盯着我的[nudity].</li>
     <li>r_logentry-&gt;我试图专注于倒数，但我 [saw] [RECIPIENT_nameDef] [staring]。</li>
     <li>r_logentry-&gt;带着[emotion]的表情，我看向[RECIPIENT_nameDef]，知道他们[saw]了我完全的[nudity]，因为我正在[Surgery]。</li>
@@ -3096,7 +3096,7 @@
     <li>r_logentry-&gt;那是一幅[emotion]的景象；我[seen][RECIPIENT_nameDef]笨拙地遮盖[RECIPIENT_possessive][nudity]。</li>
     <li>r_logentry-&gt;我[seen]一道[nudity]闪过，然后[RECIPIENT_nameDef]做出[emotion]的尝试去隐藏它。</li>
     <li>r_logentry-&gt;[RECIPIENT_nameDef]看起来[emotion]；我[seen]他们试图遮盖[RECIPIENT_possessive][nudity]。</li>
-    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]带着[eemotion]的反应——那纯粹是[emotion]，因为他们遮挡了[RECIPIENT_possessive][nudity]。</li>
+    <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]带着[emotion]的反应——那纯粹是[emotion]，因为他们遮挡了[RECIPIENT_possessive][nudity]。</li>
     <li>r_logentry-&gt;一个[emotion]的时刻过去了，我[seen][RECIPIENT_nameDef]遮盖着[RECIPIENT_possessive][nudity]。</li>
     <li>r_logentry-&gt;我[seen][RECIPIENT_nameDef]和[RECIPIENT_possessive][emotion]匆忙地隐藏[RECIPIENT_possessive][nudity]不让我看到。</li>
     <li>seen-&gt;瞥了一眼</li>
@@ -3617,7 +3617,7 @@
     <li>r_logentry-&gt;[RECIPIENT_nameDef] 在冰冷的地板上 [raped]，我以 [emotion] 的眼神瞥了一眼 [RECIPIENT_possessive] 的状态。</li>
     <li>r_logentry-&gt;[RECIPIENT_nameDef] [raped]，我的眼神流露出 [emotion] 的情绪。</li>
     <li>r_logentry-&gt;[RECIPIENT_nameDef] 因 [raped] 而满脸 [emotion]，我的脸上也显露 [emotion]。</li>
-    <li>r_logentry-&gt;[RECIPIENT_nameDef] [rape]，[RECIPIENT_possessive] 的眼神透露出[emotion]情绪。</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef] [raped]，[RECIPIENT_possessive] 的眼神透露出[emotion]情绪。</li>
     <li>r_logentry-&gt;[raped] 的时刻，[RECIPIENT_nameDef] 脸上带着 [emotion]。</li>
     <li>r_logentry-&gt;[raped] 的时刻，[RECIPIENT_nameDef] 脸上带着 [emotion]。</li>
     <li>r_logentry-&gt;在[raped]的过程中，闪过了一丝[emotion]。</li>
