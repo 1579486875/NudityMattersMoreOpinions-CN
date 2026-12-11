@@ -68,3 +68,7 @@ keystore.local
 .vs/
 Assets.zip*
 _backup/
+
+# 2026-12-11 补充
+*.pdb
+*.log
